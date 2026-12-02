@@ -1,0 +1,130 @@
+{
+ "versions": {
+  "Python": "3.12.3",
+  "pandas": "3.0.6",
+  "NumPy": "2.5.4",
+  "scikit-learn": "1.9.1",
+  "Matplotlib": "3.11.2"
+ },
+ "seed": 42,
+ "n_raw": 3190,
+ "raw_class_counts": {
+  "EI": 767,
+  "IE": 768,
+  "N": 1655
+ },
+ "raw_class_pct": {
+  "EI": 24.0,
+  "IE": 24.1,
+  "N": 51.9
+ },
+ "seq_len_values": [
+  60
+ ],
+ "n_seqs_with_ambiguity": 15,
+ "n_exact_duplicates_dropped": 185,
+ "n_sequences_with_conflicting_labels": 1,
+ "n_clean": 3005,
+ "clean_class_counts": {
+  "EI": 679,
+  "IE": 673,
+  "N": 1653
+ },
+ "clean_class_pct": {
+  "EI": 22.6,
+  "IE": 22.4,
+  "N": 55.0
+ },
+ "n_train": 2404,
+ "n_test": 601,
+ "train_class_counts": {
+  "EI": 543,
+  "IE": 538,
+  "N": 1323
+ },
+ "test_class_counts": {
+  "EI": 136,
+  "IE": 135,
+  "N": 330
+ },
+ "junction_freqs": {
+  "EI_G_at_+1": 0.9970544918998527,
+  "EI_T_at_+2": 0.9882179675994109,
+  "IE_A_at_-2": 0.9955423476968797,
+  "IE_G_at_-1": 0.9970282317979198,
+  "N_G_at_+1": 0.278886872353297,
+  "N_T_at_+2": 0.2540834845735027,
+  "N_A_at_-2": 0.2413793103448276,
+  "N_G_at_-1": 0.2601330913490623
+ },
+ "pyrimidine_frac_-16_to_-3": {
+  "EI": 0.49400378708184306,
+  "IE": 0.7973890893653153,
+  "N": 0.49191945380693114
+ },
+ "best_config": {
+  "Model": "Random forest",
+  "Features": "One-hot (240)"
+ },
+ "test_accuracy": 0.9633943427620633,
+ "test_macro_f1": 0.9581411794137876,
+ "test_per_class": {
+  "EI": {
+   "precision": 0.948905109489051,
+   "recall": 0.9558823529411765,
+   "f1-score": 0.9523809523809523,
+   "support": 136.0
+  },
+  "IE": {
+   "precision": 0.9548872180451128,
+   "recall": 0.9407407407407408,
+   "f1-score": 0.9477611940298507,
+   "support": 135.0
+  },
+  "N": {
+   "precision": 0.972809667673716,
+   "recall": 0.9757575757575757,
+   "f1-score": 0.9742813918305597,
+   "support": 330.0
+  }
+ },
+ "confusion_matrix": [
+  [
+   130,
+   1,
+   5
+  ],
+  [
+   4,
+   127,
+   4
+  ],
+  [
+   3,
+   5,
+   322
+  ]
+ ],
+ "baseline_test_accuracy": 0.5490848585690515,
+ "baseline_test_macro_f1": 0.23630504833512353,
+ "rf_onehot_top6_positions": [
+  -1,
+  -2,
+  2,
+  1,
+  5,
+  -3
+ ],
+ "rf_onehot_top6_importance": [
+  0.1286328805704981,
+  0.10313072035002895,
+  0.09671540973134349,
+  0.08576777357503126,
+  0.06751586722419609,
+  0.05120442866717099
+ ],
+ "h2_n_top6_within_4nt": 5,
+ "h2_supported": true,
+ "h1_supported": true,
+ "rf_importance_share_within_4nt": 0.5294531280023957
+}

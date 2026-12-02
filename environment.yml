@@ -1,0 +1,13 @@
+name: splice-site
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - jupyter
+  - pip
+  - pip:
+      - ucimlrepo   # only used as a last-resort data loader
